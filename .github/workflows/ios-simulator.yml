@@ -1,0 +1,23 @@
+# Backup simulator compile check. Manual trigger only — private-repo
+# macOS minutes are expensive, so nothing runs on push/PR automatically.
+name: iOS Simulator Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: Build for iOS Simulator (unsigned)
+        run: |
+          xcodebuild build \
+            -project DramaBite.xcodeproj \
+            -scheme DramaBite \
+            -destination 'generic/platform=iOS Simulator' \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO
