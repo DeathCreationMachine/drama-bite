@@ -34,8 +34,8 @@ final class AdService {
     private let provider: RewardedAdProvider
     private(set) var isShowingAd = false
 
-    init(provider: RewardedAdProvider = SimulatedRewardedAdProvider()) {
-        self.provider = provider
+    init(provider: RewardedAdProvider? = nil) {
+        self.provider = provider ?? SimulatedRewardedAdProvider()
     }
 
     /// Shows a rewarded ad and, on reward, permanently unlocks the episode.
