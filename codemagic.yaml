@@ -40,8 +40,6 @@ workflows:
       app_store_connect: codemagic
     environment:
       ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.abdulrahman.dramabite
         certificates:
           - cube_sprinkle_distribution
         provisioning_profiles:
