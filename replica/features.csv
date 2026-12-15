@@ -1,0 +1,28 @@
+area,feature,status,notes
+Feed,Vertical paging episodes,done,scrollTargetBehavior paging; only current page plays
+Feed,Tap play/pause + indicator,done,userPaused respected across sheet open/close
+Feed,Mute toggle,done,feed-level state applied per page
+Feed,Progress bar + scrub,done,drag to seek
+Feed,Auto-advance next episode,done,toggle in Profile; loops final episode
+Feed,Resume position,done,from persisted WatchProgress
+Feed,Like / favorite / share,done,share via ShareLink text
+Feed,Series switcher menu,done,resumes last episode of chosen series
+Feed,Locked overlay ad-or-VIP,done,simulated ad; real SDK TODO
+Discover,Search + genre chips + poster grid,done,generated gradient posters
+Discover,Series detail + episode labels,done,play/continue + favorite
+My List,Continue Watching,done,progress bar + time left
+My List,Favorites grid,done,context-menu remove
+Profile,VIP status + manage/cancel,done,manageSubscriptionsSheet
+Profile,Restore purchases,done,AppStore.sync with feedback
+Profile,Settings toggles,done,autoplay next; haptics
+Profile,Clear watch history,done,confirmation dialog
+Paywall,Monthly 4.99 / Yearly 39.99,done,StoreKit 2; fallback cards when products missing
+Paywall,Renewal terms + legal links,done,placeholder example.com URLs TODO
+Drawer,FREE/UNLOCKED/Ad-or-VIP labels,done,current episode highlighted
+Persistence,Unlocks/favorites/likes/progress,done,UserDefaults Codable v1 keys
+Catalog,Bundled JSON 8 series x 8 eps,done,placeholder sample MP4s
+Catalog,Remote catalog URL,ready,CatalogService.remoteCatalogURL unset
+Ads,RewardedAdProvider protocol,done,simulated provider; AdMob/AppLovin TODO
+Content,Real licensed/AI series,blocked,needs content decision + Cloudflare Stream
+Release,GitHub repo + Codemagic + TestFlight,blocked,needs user go-ahead
+Release,App Store submission,blocked,needs content + ad SDK + products + legal URLs
