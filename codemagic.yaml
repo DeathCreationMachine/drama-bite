@@ -1,0 +1,75 @@
+# DramaBite CI — Codemagic
+# Both workflows are MANUAL ONLY (no `triggering:` block) to protect the
+# free build minutes on the private repo. Start them from the Codemagic UI.
+#
+# Before the TestFlight workflow can run, in Codemagic:
+#   1. Connect this repo and add an App Store Connect API key integration
+#      named "codemagic" (Team settings > Integrations > App Store Connect).
+#   2. Create an environment variable group "app_store" containing:
+#        APPLE_ID   = numeric App Store Connect app ID (e.g. 1234567890)
+#      (BUNDLE_ID is set below; no secrets live in this file.)
+# See PUBLISHING.md for the full sequence.
+
+workflows:
+  ios-simulator-check:
+    name: iOS Simulator Build Check (unsigned)
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Build for iOS Simulator (no signing)
+        script: |
+          xcodebuild build \
+            -project DramaBite.xcodeproj \
+            -scheme DramaBite \
+            -destination 'generic/platform=iOS Simulator' \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO
+    artifacts:
+      - /tmp/xcodebuild_logs/*.log
+
+  ios-testflight:
+    name: iOS TestFlight (signed)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      groups:
+        - app_store
+      vars:
+        BUNDLE_ID: "com.abdulrahman.dramabite"
+        XCODE_PROJECT: "DramaBite.xcodeproj"
+        XCODE_SCHEME: "DramaBite"
+      xcode: latest
+    scripts:
+      - name: Set up keychain
+        script: keychain initialize
+      - name: Fetch signing files
+        script: |
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --create
+      - name: Add certificates to keychain
+        script: keychain add-certificates
+      - name: Set up code signing in Xcode project
+        script: xcode-project use-profiles
+      - name: Increment build number
+        script: |
+          LATEST=$(app-store-connect get-latest-app-store-build-number "$APPLE_ID")
+          agvtool new-version -all $(($LATEST + 1))
+      - name: Build IPA
+        script: |
+          xcode-project build-ipa \
+            --project "$XCODE_PROJECT" \
+            --scheme "$XCODE_SCHEME"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        beta_groups:
+          - Internal Testers

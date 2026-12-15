@@ -1,0 +1,65 @@
+{
+  "identifier": "DRAMABITE01",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "DBVIPGROUP01",
+      "name": "DramaBite VIP",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "DBSUBMONTHLY1",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "All episodes, ad-free. Renews monthly, cancel anytime.",
+              "displayName": "VIP Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.abdulrahman.dramabite.vip.monthly",
+          "promotionalOffers": [],
+          "referenceName": "VIP Monthly",
+          "subscriptionGroupID": "DBVIPGROUP01",
+          "subscriptionPeriod": "P1M",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "39.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "DBSUBYEARLY01",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "All episodes, ad-free. Renews yearly, cancel anytime.",
+              "displayName": "VIP Yearly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.abdulrahman.dramabite.vip.yearly",
+          "promotionalOffers": [],
+          "referenceName": "VIP Yearly",
+          "subscriptionGroupID": "DBVIPGROUP01",
+          "subscriptionPeriod": "P1Y",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
