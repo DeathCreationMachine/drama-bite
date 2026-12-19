@@ -1,0 +1,90 @@
+name: Build starter catalog media
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/catalog-build.yml"
+      - ".github/trigger-catalog"
+permissions:
+  contents: write
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Download sources (official/verified only)
+        run: |
+          mkdir -p media/src media/out media/posters
+          cd media/src
+          curl -L --fail -o sintel.webm "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Sintel_movie_4K.webm/Sintel_movie_4K.webm.1080p.vp9.webm" &
+          curl -L --fail -o tears.webm "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Tears_of_Steel_1080p.webm/Tears_of_Steel_1080p.webm.1080p.vp9.webm" &
+          curl -L --fail -o bbb.webm "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.1080p.vp9.webm" &
+          curl -L --fail -o spring.webm "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Spring_-_Blender_Open_Movie.webm/Spring_-_Blender_Open_Movie.webm.1080p.vp9.webm" &
+          curl -L --fail -o phantom-ch1.mp4 "https://archive.org/download/10PhantomEmpireChap10GeneAutry/1%20Phantom%20Empire%20Chap%201%20Gene%20Autry.mp4" &
+          curl -L --fail -o superman-e01.mp4 "https://archive.org/download/superman-fleischer-brothers-animated-series-1941-1943/Superman%20E01%20-%20The%20Mad%20Scientist%20%281941%29.mp4" &
+          curl -L --fail -o superman-e02.mp4 "https://archive.org/download/superman-fleischer-brothers-animated-series-1941-1943/Superman%20E02%20-%20The%20Mechanical%20Monsters%20%281941%29.mp4" &
+          wait
+          ls -lh
+      - name: Encode vertical episodes
+        run: |
+          cat > /tmp/process.py <<'PYEOF'
+          import subprocess, os, concurrent.futures, sys
+          SRC="media/src"; OUT="media/out"
+          TITLES=[("sintel","sintel.webm",8,"crop"),("tears-of-steel","tears.webm",7,"crop"),
+                  ("big-buck-bunny","bbb.webm",6,"crop"),("spring","spring.webm",4,"blur"),
+                  ("phantom-empire","phantom-ch1.mp4",12,"blur")]
+          def dur(p):
+              return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",p]))
+          def vf(mode):
+              if mode=="crop":
+                  return "[0:v]scale=-2:1280:flags=bilinear,crop=720:1280,fps=30,format=yuv420p[v]"
+              return ("[0:v]split=2[bg][fg];[bg]scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,"
+                      "gblur=sigma=40,eq=brightness=-0.15[bg2];[fg]scale=720:-2:flags=bilinear[fg2];"
+                      "[bg2][fg2]overlay=(W-w)/2:(H-h)/2,fps=30,format=yuv420p[v]")
+          jobs=[]
+          for tid,fn,neps,mode in TITLES:
+              p=os.path.join(SRC,fn); d=dur(p); seg=d/neps
+              print(tid,"duration",d,flush=True)
+              for i in range(neps):
+                  jobs.append((tid,i+1,p,i*seg,seg if i<neps-1 else d-i*seg,mode,os.path.join(OUT,f"{tid}-e{i+1:02d}.mp4")))
+          for si,fn in enumerate(["superman-e01.mp4","superman-e02.mp4"]):
+              p=os.path.join(SRC,fn); d=dur(p); seg=d/4
+              for i in range(4):
+                  n=si*4+i+1
+                  jobs.append(("mad-scientist",n,p,i*seg,seg if i<3 else d-i*seg,"blur",os.path.join(OUT,f"mad-scientist-e{n:02d}.mp4")))
+          def run(job):
+              tid,n,p,start,length,mode,out=job
+              cmd=["ffmpeg","-y","-v","error","-ss",f"{start:.2f}","-i",p,"-t",f"{length:.2f}",
+                   "-filter_complex",vf(mode),"-map","[v]","-map","0:a?","-c:v","libx264","-preset","veryfast",
+                   "-crf","23","-maxrate","1600k","-bufsize","3200k","-profile:v","high","-level","4.0",
+                   "-c:a","aac","-b:a","128k","-ac","2","-movflags","+faststart",out]
+              r=subprocess.run(cmd,capture_output=True,text=True)
+              print(tid,n,"ok" if r.returncode==0 else r.stderr[-400:],os.path.getsize(out) if os.path.exists(out) else 0,flush=True)
+              return r.returncode
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+              codes=list(ex.map(run,jobs))
+          print("jobs",len(jobs),"failures",sum(1 for c in codes if c!=0))
+          sys.exit(1 if any(codes) else 0)
+          PYEOF
+          python3 /tmp/process.py
+      - name: Posters and verify
+        run: |
+          cd media
+          ffmpeg -y -v error -ss 300 -i src/sintel.webm -frames:v 1 -vf "scale=-2:1280,crop=720:1280" -q:v 3 posters/sintel.jpg
+          ffmpeg -y -v error -ss 640 -i src/tears.webm -frames:v 1 -vf "scale=-2:1280,crop=720:1280" -q:v 3 posters/tears-of-steel.jpg
+          ffmpeg -y -v error -ss 240 -i src/bbb.webm -frames:v 1 -vf "scale=-2:1280,crop=720:1280" -q:v 3 posters/big-buck-bunny.jpg
+          ffmpeg -y -v error -ss 200 -i src/spring.webm -frames:v 1 -vf "scale=-2:1280,crop=720:1280" -q:v 3 posters/spring.jpg
+          ffmpeg -y -v error -ss 900 -i src/phantom-ch1.mp4 -frames:v 1 -vf "scale=720:-2,pad=720:1280:(ow-iw)/2:(oh-ih)/2" -q:v 3 posters/phantom-empire.jpg
+          ffmpeg -y -v error -ss 300 -i src/superman-e01.mp4 -frames:v 1 -vf "scale=720:-2,pad=720:1280:(ow-iw)/2:(oh-ih)/2" -q:v 3 posters/mad-scientist.jpg
+          ls -lh out posters; du -sh out
+          for f in out/*.mp4; do ffprobe -v error -show_entries stream=codec_name,width,height -show_entries format=duration -of csv=p=0 "$f" | tr '\n' ' '; echo " $f"; done
+      - name: Publish release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view catalog-v1 >/dev/null 2>&1 || gh release create catalog-v1 --title "Starter catalog media v1" --notes "Vertical episodes: Sintel, Tears of Steel, Big Buck Bunny, Spring (CC BY, Blender Foundation); The Phantom Empire ch.1 and Fleischer Superman shorts (US public domain). See content-research/rights-evidence.md."
+          gh release upload catalog-v1 media/out/*.mp4 media/posters/*.jpg --clobber
+          gh release view catalog-v1 --json assets --jq '.assets[] | "\(.name) \(.size)"'
