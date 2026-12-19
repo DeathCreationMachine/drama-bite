@@ -1,17 +1,20 @@
 # DramaBite — Publishing Runbook
 
-Exact remaining steps, in order. Nothing here has been done yet: no repo,
-no Apple records, no external services were touched while building.
+Status: public repo DeathCreationMachine/drama-bite, GitHub Actions
+builds (Codemagic retired), internal TestFlight exists. Starter catalog
+of openly licensed / public-domain classics built — see
+content-research/starter-catalog-build.md and rights-evidence.md.
 
 > **Hard gate:** do not submit to App Review until ALL of these exist —
-> real content you have rights to, a real rewarded-ad SDK, live
-> subscription products, hosted Terms/Privacy URLs. The current build
-> ships placeholder sample videos and a simulated ad; submitting it
-> as-is risks rejection (Guidelines 2.1, 3.1.2, 4.0/5.2) and worse.
+> a real rewarded-ad SDK, live subscription products, hosted
+> Terms/Privacy URLs, and non-US rights confirmation for the PD titles.
+> The ad unlock is still simulated; submitting as-is risks rejection
+> (Guidelines 2.1, 3.1.2, 4.0/5.2) and worse.
 
 ## 0. Decisions needed first
 - [ ] Final app name (DramaBite is a placeholder) + trademark sanity check
-- [ ] Content source: licensed micro-dramas vs. AI-generated series
+- [x] Starter content: CC BY / public-domain catalog (see content-research/)
+- [ ] Long-term content: licensed micro-dramas vs. AI-generated series
 - [ ] Go-ahead to create the GitHub repo + connect Codemagic (step 1–2)
 
 ## 1. GitHub
@@ -51,15 +54,14 @@ no Apple records, no external services were touched while building.
 - [ ] Test purchase/restore/cancel in sandbox + TestFlight
 
 ## 5. Real content + streaming
-- [ ] Produce/license series (vertical 9:16, ~1–2 min episodes); confirm
-      rights in writing for every title, actor likeness and music cue
-- [ ] Upload to **Cloudflare Stream** (or Mux/AWS) → HLS `.m3u8` URLs,
-      signed URLs if you want hotlink protection
-- [ ] Host `catalog.json` (same schema as bundled) on Cloudflare R2/CDN;
-      set `CatalogService.remoteCatalogURL`
-- [ ] Replace poster gradients with real key art (or keep generated art
-      if AI series — decide per title)
-- [ ] Remove every `gtv-videos-bucket` sample URL; grep to confirm
+- [x] Starter series produced (vertical 720×1280 MP4 episodes);
+      rights evidence per title in content-research/rights-evidence.md
+- [ ] Confirm non-US (incl. Saudi/Gulf) status of PD titles before
+      monetised international release
+- [ ] Move episode hosting from GitHub Release assets to Cloudflare
+      Stream/R2 (R2 not yet enabled on the account) → HLS `.m3u8`
+- [ ] Host `catalog.json` remotely; set `CatalogService.remoteCatalogURL`
+- [x] Placeholder sample URLs removed from bundled catalog
 - [ ] Preload next episode player item for instant swipes (perf pass)
 
 ## 6. Rewarded ads
