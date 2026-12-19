@@ -1,618 +1,497 @@
 {
-  "version": 1,
+  "version": 2,
   "series": [
     {
-      "id": "midnight-ceo",
-      "title": "Married to the Midnight CEO",
-      "genre": "CEO Romance",
-      "tagline": "One contract. Ninety days. No falling in love.",
-      "synopsis": "Broke illustrator June signs a 90-day marriage contract with insomniac tech CEO Adrian Vale to save her studio. He works all night, trusts no one, and has one rule: never ask about the locked floor. She breaks it on day three.",
-      "year": 2026,
-      "gradientIndex": 0,
-      "symbolName": "crown.fill",
-      "baseLikes": 128400,
+      "id": "sintel",
+      "title": "Sintel",
+      "genre": "Animated Drama",
+      "year": 2010,
+      "gradientIndex": 2,
+      "symbolName": "wind",
+      "baseLikes": 48200,
+      "tagline": "She crossed a frozen world to find the dragon she lost.",
+      "synopsis": "A young wanderer searches the ends of the earth for the baby dragon she once rescued. A wordless, heartbreaking quest about love, time and letting go — the Blender open movie, re-edited into vertical episodes.",
+      "eps": [
+        "The Wanderer",
+        "Scales",
+        "The First Flight",
+        "Into the Snow",
+        "The Shaman's Warning",
+        "The Long Climb",
+        "What the Ice Kept",
+        "The Dragon"
+      ],
       "episodes": [
         {
-          "id": "midnight-ceo-e01",
+          "id": "sintel-e01",
           "number": 1,
-          "title": "The Contract",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-          "durationSeconds": 75,
+          "title": "The Wanderer",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e01.mp4",
+          "durationSeconds": 111,
           "isFree": true
         },
         {
-          "id": "midnight-ceo-e02",
+          "id": "sintel-e02",
           "number": 2,
-          "title": "Rules of the House",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-          "durationSeconds": 88,
+          "title": "Scales",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e02.mp4",
+          "durationSeconds": 111,
           "isFree": true
         },
         {
-          "id": "midnight-ceo-e03",
+          "id": "sintel-e03",
           "number": 3,
-          "title": "The Locked Floor",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
-          "durationSeconds": 101,
-          "isFree": false
-        },
-        {
-          "id": "midnight-ceo-e04",
-          "number": 4,
-          "title": "A Kiss for the Cameras",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
-          "durationSeconds": 114,
-          "isFree": false
-        },
-        {
-          "id": "midnight-ceo-e05",
-          "number": 5,
-          "title": "His Ex Returns",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
-          "durationSeconds": 77,
-          "isFree": false
-        },
-        {
-          "id": "midnight-ceo-e06",
-          "number": 6,
-          "title": "The Ledger",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-          "durationSeconds": 90,
-          "isFree": false
-        },
-        {
-          "id": "midnight-ceo-e07",
-          "number": 7,
-          "title": "Ninety Days",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-          "durationSeconds": 103,
-          "isFree": false
-        },
-        {
-          "id": "midnight-ceo-e08",
-          "number": 8,
-          "title": "Mrs. Vale",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-          "durationSeconds": 116,
-          "isFree": false
-        }
-      ]
-    },
-    {
-      "id": "buried-heiress",
-      "title": "The Heiress They Buried",
-      "genre": "Revenge",
-      "tagline": "They took her name. She's taking everything back.",
-      "synopsis": "Declared dead by her own family so her stepmother could seize the company, Mara Quinn returns five years later under a new face and a better plan. Every boardroom she enters, someone who betrayed her starts to sweat.",
-      "year": 2026,
-      "gradientIndex": 1,
-      "symbolName": "flame.fill",
-      "baseLikes": 203100,
-      "episodes": [
-        {
-          "id": "buried-heiress-e01",
-          "number": 1,
-          "title": "Funeral for a Living Girl",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-          "durationSeconds": 79,
-          "isFree": true
-        },
-        {
-          "id": "buried-heiress-e02",
-          "number": 2,
-          "title": "A New Face",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
-          "durationSeconds": 92,
-          "isFree": true
-        },
-        {
-          "id": "buried-heiress-e03",
-          "number": 3,
-          "title": "First Blood",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-          "durationSeconds": 105,
-          "isFree": false
-        },
-        {
-          "id": "buried-heiress-e04",
-          "number": 4,
-          "title": "The Will",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-          "durationSeconds": 118,
-          "isFree": false
-        },
-        {
-          "id": "buried-heiress-e05",
-          "number": 5,
-          "title": "Allies and Traitors",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
-          "durationSeconds": 81,
-          "isFree": false
-        },
-        {
-          "id": "buried-heiress-e06",
-          "number": 6,
-          "title": "The Gala",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
-          "durationSeconds": 94,
-          "isFree": false
-        },
-        {
-          "id": "buried-heiress-e07",
-          "number": 7,
-          "title": "Confession Tape",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
-          "durationSeconds": 107,
-          "isFree": false
-        },
-        {
-          "id": "buried-heiress-e08",
-          "number": 8,
-          "title": "Queen Takes the Tower",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-          "durationSeconds": 120,
-          "isFree": false
-        }
-      ]
-    },
-    {
-      "id": "villains-wife",
-      "title": "Reborn as the Villain's Wife",
-      "genre": "Fantasy",
-      "tagline": "She knows how this story ends. She's rewriting it.",
-      "synopsis": "Novel editor Sera wakes up inside her favorite webnovel \u2014 as the villain's doomed wife, three chapters from execution. Her only weapon is knowing every plot twist, and the villain is not who the book said he was.",
-      "year": 2026,
-      "gradientIndex": 3,
-      "symbolName": "moon.stars.fill",
-      "baseLikes": 96700,
-      "episodes": [
-        {
-          "id": "villains-wife-e01",
-          "number": 1,
-          "title": "Chapter One: Execution Day",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-          "durationSeconds": 83,
-          "isFree": true
-        },
-        {
-          "id": "villains-wife-e02",
-          "number": 2,
-          "title": "The Villain Smiles",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-          "durationSeconds": 96,
-          "isFree": true
-        },
-        {
-          "id": "villains-wife-e03",
-          "number": 3,
-          "title": "Poison in the Tea",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-          "durationSeconds": 109,
-          "isFree": false
-        },
-        {
-          "id": "villains-wife-e04",
-          "number": 4,
-          "title": "A Deal in the Dark",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
-          "durationSeconds": 122,
-          "isFree": false
-        },
-        {
-          "id": "villains-wife-e05",
-          "number": 5,
-          "title": "The Hero Arrives",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-          "durationSeconds": 85,
-          "isFree": false
-        },
-        {
-          "id": "villains-wife-e06",
-          "number": 6,
-          "title": "Off Script",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-          "durationSeconds": 98,
-          "isFree": false
-        },
-        {
-          "id": "villains-wife-e07",
-          "number": 7,
-          "title": "The Real Ending",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "title": "The First Flight",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e03.mp4",
           "durationSeconds": 111,
           "isFree": false
         },
         {
-          "id": "villains-wife-e08",
-          "number": 8,
-          "title": "Long Live the Villainess",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
-          "durationSeconds": 124,
-          "isFree": false
-        }
-      ]
-    },
-    {
-      "id": "nanny-secret",
-      "title": "The Nanny Who Knew Too Much",
-      "genre": "Thriller",
-      "tagline": "Every house has a room you don't enter.",
-      "synopsis": "New nanny Tess loves the kids, likes the pay, and does not ask why the west wing is sealed or why the previous nanny left mid-night. Then the youngest starts drawing pictures of a woman nobody will name.",
-      "year": 2026,
-      "gradientIndex": 4,
-      "symbolName": "eye.fill",
-      "baseLikes": 74100,
-      "episodes": [
-        {
-          "id": "nanny-secret-e01",
-          "number": 1,
-          "title": "First Day",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
-          "durationSeconds": 87,
-          "isFree": true
-        },
-        {
-          "id": "nanny-secret-e02",
-          "number": 2,
-          "title": "The Sealed Wing",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-          "durationSeconds": 100,
-          "isFree": true
-        },
-        {
-          "id": "nanny-secret-e03",
-          "number": 3,
-          "title": "Drawings",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-          "durationSeconds": 113,
-          "isFree": false
-        },
-        {
-          "id": "nanny-secret-e04",
+          "id": "sintel-e04",
           "number": 4,
-          "title": "Night Noises",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-          "durationSeconds": 76,
+          "title": "Into the Snow",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e04.mp4",
+          "durationSeconds": 111,
           "isFree": false
         },
         {
-          "id": "nanny-secret-e05",
+          "id": "sintel-e05",
           "number": 5,
-          "title": "The Previous Nanny",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-          "durationSeconds": 89,
+          "title": "The Shaman's Warning",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e05.mp4",
+          "durationSeconds": 111,
           "isFree": false
         },
         {
-          "id": "nanny-secret-e06",
+          "id": "sintel-e06",
           "number": 6,
-          "title": "What the Walls Heard",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
-          "durationSeconds": 102,
+          "title": "The Long Climb",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e06.mp4",
+          "durationSeconds": 111,
           "isFree": false
         },
         {
-          "id": "nanny-secret-e07",
+          "id": "sintel-e07",
           "number": 7,
-          "title": "The Truth Upstairs",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-          "durationSeconds": 115,
+          "title": "What the Ice Kept",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e07.mp4",
+          "durationSeconds": 111,
           "isFree": false
         },
         {
-          "id": "nanny-secret-e08",
+          "id": "sintel-e08",
           "number": 8,
-          "title": "Run",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-          "durationSeconds": 78,
+          "title": "The Dragon",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e08.mp4",
+          "durationSeconds": 111,
           "isFree": false
         }
       ]
     },
     {
-      "id": "small-town-secret",
-      "title": "Small Town, Big Secret",
-      "genre": "Romance",
-      "tagline": "She came home to sell the bakery. He never left.",
-      "synopsis": "City chef Rosa returns to Cedar Falls to sell her grandmother's bakery and leave within a week. The buyer is her first love, the town is hiding why grandma really closed, and the sourdough starter is older than both of them.",
-      "year": 2026,
-      "gradientIndex": 5,
-      "symbolName": "heart.fill",
-      "baseLikes": 58900,
+      "id": "tears-of-steel",
+      "title": "Tears of Steel",
+      "genre": "Sci-Fi Romance",
+      "year": 2012,
+      "gradientIndex": 0,
+      "symbolName": "bolt.heart.fill",
+      "baseLikes": 39100,
+      "tagline": "Forty years after robots took Amsterdam, he gets one chance to rewrite the breakup that caused it.",
+      "synopsis": "Scientists restage a forty-year-old heartbreak to negotiate with the machines that destroyed the world. Live-action sci-fi romance from Blender Studio, re-edited into vertical episodes.",
+      "eps": [
+        "Amsterdam, Forty Years On",
+        "The Restaging",
+        "Celia",
+        "The Machines Remember",
+        "Don't Let Go",
+        "The Bridge",
+        "Tears of Steel"
+      ],
       "episodes": [
         {
-          "id": "small-town-secret-e01",
+          "id": "tears-of-steel-e01",
           "number": 1,
-          "title": "Homecoming",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
-          "durationSeconds": 91,
+          "title": "Amsterdam, Forty Years On",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e01.mp4",
+          "durationSeconds": 105,
           "isFree": true
         },
         {
-          "id": "small-town-secret-e02",
+          "id": "tears-of-steel-e02",
           "number": 2,
-          "title": "The Buyer",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
-          "durationSeconds": 104,
+          "title": "The Restaging",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e02.mp4",
+          "durationSeconds": 105,
           "isFree": true
         },
         {
-          "id": "small-town-secret-e03",
+          "id": "tears-of-steel-e03",
           "number": 3,
-          "title": "Grandma's Recipe Box",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
-          "durationSeconds": 117,
-          "isFree": false
-        },
-        {
-          "id": "small-town-secret-e04",
-          "number": 4,
-          "title": "Market Day",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-          "durationSeconds": 80,
-          "isFree": false
-        },
-        {
-          "id": "small-town-secret-e05",
-          "number": 5,
-          "title": "Old Sparks",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-          "durationSeconds": 93,
-          "isFree": false
-        },
-        {
-          "id": "small-town-secret-e06",
-          "number": 6,
-          "title": "The Letter",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-          "durationSeconds": 106,
-          "isFree": false
-        },
-        {
-          "id": "small-town-secret-e07",
-          "number": 7,
-          "title": "One Last Bake",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-          "durationSeconds": 119,
-          "isFree": false
-        },
-        {
-          "id": "small-town-secret-e08",
-          "number": 8,
-          "title": "Stay",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
-          "durationSeconds": 82,
-          "isFree": false
-        }
-      ]
-    },
-    {
-      "id": "last-text",
-      "title": "The Last Text From Tomorrow",
-      "genre": "Sci-Fi",
-      "tagline": "Every morning, one message from 24 hours ahead.",
-      "synopsis": "ER nurse Dana starts receiving texts from her own number, timestamped tomorrow. Save the man in bed six. Don't take the elevator. Each warning works \u2014 until one reads: whatever you do, don't save me.",
-      "year": 2026,
-      "gradientIndex": 2,
-      "symbolName": "bolt.fill",
-      "baseLikes": 112300,
-      "episodes": [
-        {
-          "id": "last-text-e01",
-          "number": 1,
-          "title": "Tomorrow, 7:04 AM",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-          "durationSeconds": 95,
-          "isFree": true
-        },
-        {
-          "id": "last-text-e02",
-          "number": 2,
-          "title": "Bed Six",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-          "durationSeconds": 108,
-          "isFree": true
-        },
-        {
-          "id": "last-text-e03",
-          "number": 3,
-          "title": "The Elevator",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
-          "durationSeconds": 121,
-          "isFree": false
-        },
-        {
-          "id": "last-text-e04",
-          "number": 4,
-          "title": "Proof",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
-          "durationSeconds": 84,
-          "isFree": false
-        },
-        {
-          "id": "last-text-e05",
-          "number": 5,
-          "title": "The Pattern",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
-          "durationSeconds": 97,
-          "isFree": false
-        },
-        {
-          "id": "last-text-e06",
-          "number": 6,
-          "title": "Who Is Sending This",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-          "durationSeconds": 110,
-          "isFree": false
-        },
-        {
-          "id": "last-text-e07",
-          "number": 7,
-          "title": "Don't Save Me",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-          "durationSeconds": 123,
-          "isFree": false
-        },
-        {
-          "id": "last-text-e08",
-          "number": 8,
-          "title": "Yesterday's Choice",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-          "durationSeconds": 86,
-          "isFree": false
-        }
-      ]
-    },
-    {
-      "id": "grandmas-recipe",
-      "title": "Grandma's Billion-Dollar Recipe",
-      "genre": "Family",
-      "tagline": "Three siblings. One recipe. Zero trust.",
-      "synopsis": "When noodle-shop legend Grandma Lin dies, her will leaves the empire to whichever grandchild can recreate her secret broth. The catch: she changed one ingredient every year for forty years, and each sibling remembers a different version.",
-      "year": 2026,
-      "gradientIndex": 6,
-      "symbolName": "house.fill",
-      "baseLikes": 45600,
-      "episodes": [
-        {
-          "id": "grandmas-recipe-e01",
-          "number": 1,
-          "title": "The Will",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-          "durationSeconds": 99,
-          "isFree": true
-        },
-        {
-          "id": "grandmas-recipe-e02",
-          "number": 2,
-          "title": "Three Bowls",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
-          "durationSeconds": 112,
-          "isFree": true
-        },
-        {
-          "id": "grandmas-recipe-e03",
-          "number": 3,
-          "title": "Brother vs. Sister",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-          "durationSeconds": 75,
-          "isFree": false
-        },
-        {
-          "id": "grandmas-recipe-e04",
-          "number": 4,
-          "title": "The Old Notebook",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-          "durationSeconds": 88,
-          "isFree": false
-        },
-        {
-          "id": "grandmas-recipe-e05",
-          "number": 5,
-          "title": "A Rival Restaurant",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
-          "durationSeconds": 101,
-          "isFree": false
-        },
-        {
-          "id": "grandmas-recipe-e06",
-          "number": 6,
-          "title": "The Missing Ingredient",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
-          "durationSeconds": 114,
-          "isFree": false
-        },
-        {
-          "id": "grandmas-recipe-e07",
-          "number": 7,
-          "title": "Judgement Day",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
-          "durationSeconds": 77,
-          "isFree": false
-        },
-        {
-          "id": "grandmas-recipe-e08",
-          "number": 8,
-          "title": "Family Recipe",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-          "durationSeconds": 90,
-          "isFree": false
-        }
-      ]
-    },
-    {
-      "id": "boardroom-coup",
-      "title": "Love After the Boardroom Coup",
-      "genre": "Comedy",
-      "tagline": "She staged a coup. He brought flowers to it.",
-      "synopsis": "Junior analyst Priya accidentally exposes her CEO's fraud live on an earnings call and becomes the company's reluctant new boss overnight. Her first order of business: survive the board, the press, and the very distracting CFO who keeps bringing her coffee.",
-      "year": 2026,
-      "gradientIndex": 7,
-      "symbolName": "sparkles",
-      "baseLikes": 39800,
-      "episodes": [
-        {
-          "id": "boardroom-coup-e01",
-          "number": 1,
-          "title": "The Earnings Call",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-          "durationSeconds": 103,
-          "isFree": true
-        },
-        {
-          "id": "boardroom-coup-e02",
-          "number": 2,
-          "title": "Accidental CEO",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-          "durationSeconds": 116,
-          "isFree": true
-        },
-        {
-          "id": "boardroom-coup-e03",
-          "number": 3,
-          "title": "Boardroom Sharks",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-          "durationSeconds": 79,
-          "isFree": false
-        },
-        {
-          "id": "boardroom-coup-e04",
-          "number": 4,
-          "title": "Coffee and Conspiracy",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
-          "durationSeconds": 92,
-          "isFree": false
-        },
-        {
-          "id": "boardroom-coup-e05",
-          "number": 5,
-          "title": "The Press Conference",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "title": "Celia",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e03.mp4",
           "durationSeconds": 105,
           "isFree": false
         },
         {
-          "id": "boardroom-coup-e06",
+          "id": "tears-of-steel-e04",
+          "number": 4,
+          "title": "The Machines Remember",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e04.mp4",
+          "durationSeconds": 105,
+          "isFree": false
+        },
+        {
+          "id": "tears-of-steel-e05",
+          "number": 5,
+          "title": "Don't Let Go",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e05.mp4",
+          "durationSeconds": 105,
+          "isFree": false
+        },
+        {
+          "id": "tears-of-steel-e06",
           "number": 6,
-          "title": "Hostile Takeover",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-          "durationSeconds": 118,
+          "title": "The Bridge",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e06.mp4",
+          "durationSeconds": 105,
           "isFree": false
         },
         {
-          "id": "boardroom-coup-e07",
+          "id": "tears-of-steel-e07",
           "number": 7,
-          "title": "The Vote",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
-          "durationSeconds": 81,
+          "title": "Tears of Steel",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e07.mp4",
+          "durationSeconds": 105,
+          "isFree": false
+        }
+      ]
+    },
+    {
+      "id": "phantom-empire",
+      "title": "The Phantom Empire",
+      "genre": "Vintage Serial",
+      "year": 1935,
+      "gradientIndex": 5,
+      "symbolName": "antenna.radiowaves.left.and.right",
+      "baseLikes": 21400,
+      "tagline": "A singing cowboy. A lost city 25,000 feet below. A cliffhanger every episode.",
+      "synopsis": "Radio star Gene Autry discovers Murania, a technologically advanced civilisation beneath his ranch — and its queen wants him dead. Chapter One of the 1935 cliffhanger serial, split into micro-episodes.",
+      "eps": [
+        "The Singing Cowboy",
+        "A Signal from Below",
+        "The Thunder Riders",
+        "Beneath the Ranch",
+        "The Queen of Murania",
+        "Captured",
+        "The Death Ray",
+        "Escape Attempt",
+        "The Underground City",
+        "Betrayal",
+        "The Pit",
+        "To Be Continued"
+      ],
+      "episodes": [
+        {
+          "id": "phantom-empire-e01",
+          "number": 1,
+          "title": "The Singing Cowboy",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e01.mp4",
+          "durationSeconds": 153,
+          "isFree": true
+        },
+        {
+          "id": "phantom-empire-e02",
+          "number": 2,
+          "title": "A Signal from Below",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e02.mp4",
+          "durationSeconds": 153,
+          "isFree": true
+        },
+        {
+          "id": "phantom-empire-e03",
+          "number": 3,
+          "title": "The Thunder Riders",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e03.mp4",
+          "durationSeconds": 153,
           "isFree": false
         },
         {
-          "id": "boardroom-coup-e08",
+          "id": "phantom-empire-e04",
+          "number": 4,
+          "title": "Beneath the Ranch",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e04.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e05",
+          "number": 5,
+          "title": "The Queen of Murania",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e05.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e06",
+          "number": 6,
+          "title": "Captured",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e06.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e07",
+          "number": 7,
+          "title": "The Death Ray",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e07.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e08",
           "number": 8,
-          "title": "Boss Lady",
-          "videoURLString": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
-          "durationSeconds": 94,
+          "title": "Escape Attempt",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e08.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e09",
+          "number": 9,
+          "title": "The Underground City",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e09.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e10",
+          "number": 10,
+          "title": "Betrayal",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e10.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e11",
+          "number": 11,
+          "title": "The Pit",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e11.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "phantom-empire-e12",
+          "number": 12,
+          "title": "To Be Continued",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e12.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        }
+      ]
+    },
+    {
+      "id": "mad-scientist",
+      "title": "The Mad Scientist",
+      "genre": "Vintage Cartoon",
+      "year": 1941,
+      "gradientIndex": 3,
+      "symbolName": "building.2.fill",
+      "baseLikes": 33700,
+      "tagline": "1941. A mad scientist aims a death ray at Metropolis.",
+      "synopsis": "Two Fleischer Studios cartoon classics from 1941: a mad scientist's electrothanasia ray, then an army of mechanical monsters robbing the city. Public-domain prints, re-edited into vertical episodes.",
+      "eps": [
+        "The Mad Scientist I",
+        "The Mad Scientist II",
+        "The Mad Scientist III",
+        "The Mad Scientist IV",
+        "The Mechanical Monsters I",
+        "The Mechanical Monsters II",
+        "The Mechanical Monsters III",
+        "The Mechanical Monsters IV"
+      ],
+      "episodes": [
+        {
+          "id": "mad-scientist-e01",
+          "number": 1,
+          "title": "The Mad Scientist I",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e01.mp4",
+          "durationSeconds": 155,
+          "isFree": true
+        },
+        {
+          "id": "mad-scientist-e02",
+          "number": 2,
+          "title": "The Mad Scientist II",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e02.mp4",
+          "durationSeconds": 155,
+          "isFree": true
+        },
+        {
+          "id": "mad-scientist-e03",
+          "number": 3,
+          "title": "The Mad Scientist III",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e03.mp4",
+          "durationSeconds": 155,
+          "isFree": false
+        },
+        {
+          "id": "mad-scientist-e04",
+          "number": 4,
+          "title": "The Mad Scientist IV",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e04.mp4",
+          "durationSeconds": 155,
+          "isFree": false
+        },
+        {
+          "id": "mad-scientist-e05",
+          "number": 5,
+          "title": "The Mechanical Monsters I",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e05.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "mad-scientist-e06",
+          "number": 6,
+          "title": "The Mechanical Monsters II",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e06.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "mad-scientist-e07",
+          "number": 7,
+          "title": "The Mechanical Monsters III",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e07.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        },
+        {
+          "id": "mad-scientist-e08",
+          "number": 8,
+          "title": "The Mechanical Monsters IV",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e08.mp4",
+          "durationSeconds": 153,
+          "isFree": false
+        }
+      ]
+    },
+    {
+      "id": "big-buck-bunny",
+      "title": "Big Buck Bunny",
+      "genre": "Animated Comedy",
+      "year": 2008,
+      "gradientIndex": 6,
+      "symbolName": "leaf.fill",
+      "baseLikes": 42800,
+      "tagline": "The forest bullies picked the wrong bunny.",
+      "synopsis": "A gentle giant rabbit finally snaps after one prank too many from three forest bullies. Blender's beloved comedy short, re-edited into vertical episodes.",
+      "eps": [
+        "A Peaceful Morning",
+        "The Bullies",
+        "One Prank Too Many",
+        "The Bunny Plans",
+        "Revenge, Served Cute",
+        "Credits"
+      ],
+      "episodes": [
+        {
+          "id": "big-buck-bunny-e01",
+          "number": 1,
+          "title": "A Peaceful Morning",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e01.mp4",
+          "durationSeconds": 106,
+          "isFree": true
+        },
+        {
+          "id": "big-buck-bunny-e02",
+          "number": 2,
+          "title": "The Bullies",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e02.mp4",
+          "durationSeconds": 106,
+          "isFree": true
+        },
+        {
+          "id": "big-buck-bunny-e03",
+          "number": 3,
+          "title": "One Prank Too Many",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e03.mp4",
+          "durationSeconds": 106,
+          "isFree": false
+        },
+        {
+          "id": "big-buck-bunny-e04",
+          "number": 4,
+          "title": "The Bunny Plans",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e04.mp4",
+          "durationSeconds": 106,
+          "isFree": false
+        },
+        {
+          "id": "big-buck-bunny-e05",
+          "number": 5,
+          "title": "Revenge, Served Cute",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e05.mp4",
+          "durationSeconds": 106,
+          "isFree": false
+        },
+        {
+          "id": "big-buck-bunny-e06",
+          "number": 6,
+          "title": "Credits",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e06.mp4",
+          "durationSeconds": 106,
+          "isFree": false
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "title": "Spring",
+      "genre": "Animated Fantasy",
+      "year": 2019,
+      "gradientIndex": 4,
+      "symbolName": "sparkles",
+      "baseLikes": 18900,
+      "tagline": "A shepherd girl, her dog, and the spirits of the forest.",
+      "synopsis": "In an ancient forest, a young shepherd and her dog face the spirits who decide when spring may come. A poetic, wordless Blender Studio short in vertical episodes.",
+      "eps": [
+        "The Shepherd",
+        "The Spirits Wake",
+        "The Chase",
+        "Spring"
+      ],
+      "episodes": [
+        {
+          "id": "spring-e01",
+          "number": 1,
+          "title": "The Shepherd",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e01.mp4",
+          "durationSeconds": 116,
+          "isFree": true
+        },
+        {
+          "id": "spring-e02",
+          "number": 2,
+          "title": "The Spirits Wake",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e02.mp4",
+          "durationSeconds": 116,
+          "isFree": true
+        },
+        {
+          "id": "spring-e03",
+          "number": 3,
+          "title": "The Chase",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e03.mp4",
+          "durationSeconds": 116,
+          "isFree": false
+        },
+        {
+          "id": "spring-e04",
+          "number": 4,
+          "title": "Spring",
+          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e04.mp4",
+          "durationSeconds": 116,
           "isFree": false
         }
       ]

@@ -90,6 +90,11 @@ struct ProfileView: View {
                 }
 
                 Section("About") {
+                    NavigationLink {
+                        CreditsView()
+                    } label: {
+                        Label("Credits & Licenses", systemImage: "text.book.closed.fill")
+                    }
                     Link(destination: termsURL) {
                         Label("Terms of Use", systemImage: "doc.text")
                     }
@@ -101,7 +106,7 @@ struct ProfileView: View {
                         Spacer()
                         Text(appVersion).foregroundStyle(.secondary)
                     }
-                    Text("Preview build: series shown are placeholder sample content while the launch catalog is produced.")
+                    Text("Starter catalog: openly licensed and public-domain classics, re-edited into vertical episodes. See Credits & Licenses.")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -129,5 +134,95 @@ struct ProfileView: View {
                 Text(store.errorMessage ?? "Please try again.")
             }
         }
+    }
+}
+
+/// Attribution for every series in the starter catalog. CC BY titles are
+/// credited with license links and a note of the changes made (vertical
+/// crop, episode splitting, transcode); public-domain titles credit the
+/// studio, year and source archive. No endorsement is implied.
+struct CreditsView: View {
+    private struct Credit: Identifiable {
+        let id = UUID()
+        let title: String
+        let credit: String
+        let license: String
+        let licenseURL: URL?
+        let sourceURL: URL?
+    }
+
+    private let credits: [Credit] = [
+        Credit(
+            title: "Sintel (2010)",
+            credit: "© Blender Foundation | durian.blender.org. Directed by Colin Levy. Full credits scroll retained in the final episode. Changes: cropped to vertical, split into episodes, transcoded.",
+            license: "Creative Commons Attribution 3.0 (CC BY 3.0)",
+            licenseURL: URL(string: "https://creativecommons.org/licenses/by/3.0/"),
+            sourceURL: URL(string: "https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm")
+        ),
+        Credit(
+            title: "Tears of Steel (2012)",
+            credit: "(CC) Blender Foundation | mango.blender.org. Directed by Ian Hubert. Changes: cropped to vertical, split into episodes, transcoded.",
+            license: "Creative Commons Attribution 3.0 (CC BY 3.0)",
+            licenseURL: URL(string: "https://creativecommons.org/licenses/by/3.0/"),
+            sourceURL: URL(string: "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_1080p.webm")
+        ),
+        Credit(
+            title: "Big Buck Bunny (2008)",
+            credit: "(c) Blender Foundation | www.bigbuckbunny.org. Full credits scroll retained in the final episode. Changes: cropped to vertical, split into episodes, transcoded.",
+            license: "Creative Commons Attribution 3.0 (CC BY 3.0)",
+            licenseURL: URL(string: "https://creativecommons.org/licenses/by/3.0/"),
+            sourceURL: URL(string: "https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm")
+        ),
+        Credit(
+            title: "Spring (2019)",
+            credit: "© Blender Foundation | cloud.blender.org/spring. Directed by Andy Goralczyk. Changes: cropped to vertical, split into episodes, transcoded.",
+            license: "Creative Commons Attribution 4.0 (CC BY 4.0)",
+            licenseURL: URL(string: "https://creativecommons.org/licenses/by/4.0/"),
+            sourceURL: URL(string: "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm")
+        ),
+        Credit(
+            title: "The Phantom Empire (1935)",
+            credit: "Mascot Pictures, 1935. Public domain in the United States (copyright not renewed). Source print via Internet Archive. Changes: cropped to vertical, split into episodes, transcoded.",
+            license: "Public domain (United States)",
+            licenseURL: nil,
+            sourceURL: URL(string: "https://archive.org/details/10PhantomEmpireChap10GeneAutry")
+        ),
+        Credit(
+            title: "The Mad Scientist / The Mechanical Monsters (1941)",
+            credit: "Fleischer Studios for Paramount Pictures, 1941. Public domain in the United States (copyrights not renewed). Source prints via Internet Archive. Changes: cropped to vertical, split into episodes, transcoded. Character trademarks belong to their respective owners; no endorsement is implied.",
+            license: "Public domain (United States)",
+            licenseURL: nil,
+            sourceURL: URL(string: "https://archive.org/details/superman-fleischer-brothers-animated-series-1941-1943")
+        ),
+    ]
+
+    var body: some View {
+        List {
+            Section {
+                Text("Every series in this catalog is openly licensed or public domain in the United States. Episodes were cropped to vertical, split into short episodes and transcoded for streaming. Credits below satisfy the attribution terms of each license.")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
+            ForEach(credits) { credit in
+                Section(credit.title) {
+                    Text(credit.credit)
+                        .font(.footnote)
+                    if let licenseURL = credit.licenseURL {
+                        Link(credit.license, destination: licenseURL)
+                            .font(.footnote)
+                    } else {
+                        Text(credit.license)
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                    }
+                    if let sourceURL = credit.sourceURL {
+                        Link("Source", destination: sourceURL)
+                            .font(.footnote)
+                    }
+                }
+            }
+        }
+        .navigationTitle("Credits & Licenses")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
