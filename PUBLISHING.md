@@ -58,6 +58,11 @@ content-research/starter-catalog-build.md and rights-evidence.md.
       rights evidence per title in content-research/rights-evidence.md
 - [ ] Confirm non-US (incl. Saudi/Gulf) status of PD titles before
       monetised international release
+- [x] Episode playback fixed: GitHub Release assets are served as
+      octet-stream + attachment (AVPlayer refuses them — build 102
+      played nothing), so catalog URLs now go through the free
+      Cloudflare Worker proxy `dramabite-media` (backend/README.md)
+      which re-serves them as video/mp4 with Range support
 - [ ] Move episode hosting from GitHub Release assets to Cloudflare
       Stream/R2 (R2 not yet enabled on the account) → HLS `.m3u8`
 - [ ] Host `catalog.json` remotely; set `CatalogService.remoteCatalogURL`
