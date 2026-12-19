@@ -272,6 +272,14 @@ struct EpisodePageView: View {
                     .accessibilityLabel("Loading video")
             }
 
+            if canWatch, controller.loadFailed, isCurrentPage {
+                Text("Couldn't load this episode.\nCheck your connection and try again.")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.white)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 32)
+            }
+
             if let indicatorIcon {
                 Image(systemName: indicatorIcon)
                     .font(.system(size: 64, weight: .bold))

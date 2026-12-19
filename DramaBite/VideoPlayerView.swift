@@ -13,6 +13,7 @@ final class VideoPlayerController {
     let player = AVPlayer()
     private(set) var isPlaying = false
     private(set) var isBuffering = true
+    private(set) var loadFailed = false
     private(set) var progress: Double = 0          // 0...1
     private(set) var currentSeconds: Double = 0
     private(set) var durationSeconds: Double = 0
@@ -48,6 +49,7 @@ final class VideoPlayerController {
         currentSeconds = 0
         durationSeconds = 0
         isBuffering = true
+        loadFailed = false
         lastReportedSecond = -10
 
         let item = AVPlayerItem(url: url)
@@ -67,6 +69,7 @@ final class VideoPlayerController {
                     }
                 } else if item.status == .failed {
                     self.isBuffering = false
+                    self.loadFailed = true
                 }
             }
         }

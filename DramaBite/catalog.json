@@ -26,7 +26,7 @@
           "id": "sintel-e01",
           "number": 1,
           "title": "The Wanderer",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e01.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e01.mp4",
           "durationSeconds": 111,
           "isFree": true
         },
@@ -34,7 +34,7 @@
           "id": "sintel-e02",
           "number": 2,
           "title": "Scales",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e02.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e02.mp4",
           "durationSeconds": 111,
           "isFree": true
         },
@@ -42,7 +42,7 @@
           "id": "sintel-e03",
           "number": 3,
           "title": "The First Flight",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e03.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e03.mp4",
           "durationSeconds": 111,
           "isFree": false
         },
@@ -50,7 +50,7 @@
           "id": "sintel-e04",
           "number": 4,
           "title": "Into the Snow",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e04.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e04.mp4",
           "durationSeconds": 111,
           "isFree": false
         },
@@ -58,7 +58,7 @@
           "id": "sintel-e05",
           "number": 5,
           "title": "The Shaman's Warning",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e05.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e05.mp4",
           "durationSeconds": 111,
           "isFree": false
         },
@@ -66,7 +66,7 @@
           "id": "sintel-e06",
           "number": 6,
           "title": "The Long Climb",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e06.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e06.mp4",
           "durationSeconds": 111,
           "isFree": false
         },
@@ -74,7 +74,7 @@
           "id": "sintel-e07",
           "number": 7,
           "title": "What the Ice Kept",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e07.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e07.mp4",
           "durationSeconds": 111,
           "isFree": false
         },
@@ -82,7 +82,7 @@
           "id": "sintel-e08",
           "number": 8,
           "title": "The Dragon",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/sintel-e08.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/sintel-e08.mp4",
           "durationSeconds": 111,
           "isFree": false
         }
@@ -112,7 +112,7 @@
           "id": "tears-of-steel-e01",
           "number": 1,
           "title": "Amsterdam, Forty Years On",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e01.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/tears-of-steel-e01.mp4",
           "durationSeconds": 105,
           "isFree": true
         },
@@ -120,7 +120,7 @@
           "id": "tears-of-steel-e02",
           "number": 2,
           "title": "The Restaging",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e02.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/tears-of-steel-e02.mp4",
           "durationSeconds": 105,
           "isFree": true
         },
@@ -128,7 +128,7 @@
           "id": "tears-of-steel-e03",
           "number": 3,
           "title": "Celia",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e03.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/tears-of-steel-e03.mp4",
           "durationSeconds": 105,
           "isFree": false
         },
@@ -136,7 +136,7 @@
           "id": "tears-of-steel-e04",
           "number": 4,
           "title": "The Machines Remember",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e04.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/tears-of-steel-e04.mp4",
           "durationSeconds": 105,
           "isFree": false
         },
@@ -144,7 +144,7 @@
           "id": "tears-of-steel-e05",
           "number": 5,
           "title": "Don't Let Go",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e05.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/tears-of-steel-e05.mp4",
           "durationSeconds": 105,
           "isFree": false
         },
@@ -152,7 +152,7 @@
           "id": "tears-of-steel-e06",
           "number": 6,
           "title": "The Bridge",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e06.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/tears-of-steel-e06.mp4",
           "durationSeconds": 105,
           "isFree": false
         },
@@ -160,7 +160,7 @@
           "id": "tears-of-steel-e07",
           "number": 7,
           "title": "Tears of Steel",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/tears-of-steel-e07.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/tears-of-steel-e07.mp4",
           "durationSeconds": 105,
           "isFree": false
         }
@@ -195,7 +195,7 @@
           "id": "phantom-empire-e01",
           "number": 1,
           "title": "The Singing Cowboy",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e01.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e01.mp4",
           "durationSeconds": 153,
           "isFree": true
         },
@@ -203,7 +203,7 @@
           "id": "phantom-empire-e02",
           "number": 2,
           "title": "A Signal from Below",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e02.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e02.mp4",
           "durationSeconds": 153,
           "isFree": true
         },
@@ -211,7 +211,7 @@
           "id": "phantom-empire-e03",
           "number": 3,
           "title": "The Thunder Riders",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e03.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e03.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -219,7 +219,7 @@
           "id": "phantom-empire-e04",
           "number": 4,
           "title": "Beneath the Ranch",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e04.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e04.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -227,7 +227,7 @@
           "id": "phantom-empire-e05",
           "number": 5,
           "title": "The Queen of Murania",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e05.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e05.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -235,7 +235,7 @@
           "id": "phantom-empire-e06",
           "number": 6,
           "title": "Captured",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e06.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e06.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -243,7 +243,7 @@
           "id": "phantom-empire-e07",
           "number": 7,
           "title": "The Death Ray",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e07.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e07.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -251,7 +251,7 @@
           "id": "phantom-empire-e08",
           "number": 8,
           "title": "Escape Attempt",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e08.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e08.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -259,7 +259,7 @@
           "id": "phantom-empire-e09",
           "number": 9,
           "title": "The Underground City",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e09.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e09.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -267,7 +267,7 @@
           "id": "phantom-empire-e10",
           "number": 10,
           "title": "Betrayal",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e10.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e10.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -275,7 +275,7 @@
           "id": "phantom-empire-e11",
           "number": 11,
           "title": "The Pit",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e11.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e11.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -283,7 +283,7 @@
           "id": "phantom-empire-e12",
           "number": 12,
           "title": "To Be Continued",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/phantom-empire-e12.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/phantom-empire-e12.mp4",
           "durationSeconds": 153,
           "isFree": false
         }
@@ -314,7 +314,7 @@
           "id": "mad-scientist-e01",
           "number": 1,
           "title": "The Mad Scientist I",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e01.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e01.mp4",
           "durationSeconds": 155,
           "isFree": true
         },
@@ -322,7 +322,7 @@
           "id": "mad-scientist-e02",
           "number": 2,
           "title": "The Mad Scientist II",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e02.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e02.mp4",
           "durationSeconds": 155,
           "isFree": true
         },
@@ -330,7 +330,7 @@
           "id": "mad-scientist-e03",
           "number": 3,
           "title": "The Mad Scientist III",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e03.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e03.mp4",
           "durationSeconds": 155,
           "isFree": false
         },
@@ -338,7 +338,7 @@
           "id": "mad-scientist-e04",
           "number": 4,
           "title": "The Mad Scientist IV",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e04.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e04.mp4",
           "durationSeconds": 155,
           "isFree": false
         },
@@ -346,7 +346,7 @@
           "id": "mad-scientist-e05",
           "number": 5,
           "title": "The Mechanical Monsters I",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e05.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e05.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -354,7 +354,7 @@
           "id": "mad-scientist-e06",
           "number": 6,
           "title": "The Mechanical Monsters II",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e06.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e06.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -362,7 +362,7 @@
           "id": "mad-scientist-e07",
           "number": 7,
           "title": "The Mechanical Monsters III",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e07.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e07.mp4",
           "durationSeconds": 153,
           "isFree": false
         },
@@ -370,7 +370,7 @@
           "id": "mad-scientist-e08",
           "number": 8,
           "title": "The Mechanical Monsters IV",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/mad-scientist-e08.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/mad-scientist-e08.mp4",
           "durationSeconds": 153,
           "isFree": false
         }
@@ -399,7 +399,7 @@
           "id": "big-buck-bunny-e01",
           "number": 1,
           "title": "A Peaceful Morning",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e01.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/big-buck-bunny-e01.mp4",
           "durationSeconds": 106,
           "isFree": true
         },
@@ -407,7 +407,7 @@
           "id": "big-buck-bunny-e02",
           "number": 2,
           "title": "The Bullies",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e02.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/big-buck-bunny-e02.mp4",
           "durationSeconds": 106,
           "isFree": true
         },
@@ -415,7 +415,7 @@
           "id": "big-buck-bunny-e03",
           "number": 3,
           "title": "One Prank Too Many",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e03.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/big-buck-bunny-e03.mp4",
           "durationSeconds": 106,
           "isFree": false
         },
@@ -423,7 +423,7 @@
           "id": "big-buck-bunny-e04",
           "number": 4,
           "title": "The Bunny Plans",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e04.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/big-buck-bunny-e04.mp4",
           "durationSeconds": 106,
           "isFree": false
         },
@@ -431,7 +431,7 @@
           "id": "big-buck-bunny-e05",
           "number": 5,
           "title": "Revenge, Served Cute",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e05.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/big-buck-bunny-e05.mp4",
           "durationSeconds": 106,
           "isFree": false
         },
@@ -439,7 +439,7 @@
           "id": "big-buck-bunny-e06",
           "number": 6,
           "title": "Credits",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/big-buck-bunny-e06.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/big-buck-bunny-e06.mp4",
           "durationSeconds": 106,
           "isFree": false
         }
@@ -466,7 +466,7 @@
           "id": "spring-e01",
           "number": 1,
           "title": "The Shepherd",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e01.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/spring-e01.mp4",
           "durationSeconds": 116,
           "isFree": true
         },
@@ -474,7 +474,7 @@
           "id": "spring-e02",
           "number": 2,
           "title": "The Spirits Wake",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e02.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/spring-e02.mp4",
           "durationSeconds": 116,
           "isFree": true
         },
@@ -482,7 +482,7 @@
           "id": "spring-e03",
           "number": 3,
           "title": "The Chase",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e03.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/spring-e03.mp4",
           "durationSeconds": 116,
           "isFree": false
         },
@@ -490,7 +490,7 @@
           "id": "spring-e04",
           "number": 4,
           "title": "Spring",
-          "videoURLString": "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/spring-e04.mp4",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/catalog-v1/spring-e04.mp4",
           "durationSeconds": 116,
           "isFree": false
         }
