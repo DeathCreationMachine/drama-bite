@@ -5,11 +5,12 @@
 // Content-Disposition: attachment, which AVPlayer on iOS refuses to play.
 // This worker streams the same files with video/mp4 (image/jpeg for
 // posters), forwards Range requests (206 + Content-Range), and strips
-// Content-Disposition. Only catalog-v1 filenames are proxied — no open proxy.
+// Content-Disposition. Only catalog-v1 / ai-v1 filenames are proxied —
+// no open proxy.
 
 const UPSTREAM =
-  "https://github.com/DeathCreationMachine/drama-bite/releases/download/catalog-v1/";
-const FILE_RE = /^\/catalog-v1\/([a-z0-9][a-z0-9-]*\.(mp4|jpg))$/;
+  "https://github.com/DeathCreationMachine/drama-bite/releases/download/";
+const FILE_RE = /^\/(catalog-v1|ai-v1)\/([a-z0-9][a-z0-9-]*\.(mp4|jpg))$/;
 
 export default {
   async fetch(request) {
@@ -19,7 +20,7 @@ export default {
     const url = new URL(request.url);
     const match = url.pathname.match(FILE_RE);
     if (!match) return new Response("Not found", { status: 404 });
-    const [, filename, ext] = match;
+    const [, tag, filename, ext] = match;
 
     const headers = {};
     const range = request.headers.get("Range");
@@ -28,7 +29,7 @@ export default {
     // Manual redirect: forwarding Range through GitHub's 302 to the signed
     // Azure URL returns 404; fetching the Location directly with Range
     // returns a proper 206 (same as curl -L).
-    let upstream = await fetch(UPSTREAM + filename, {
+    let upstream = await fetch(UPSTREAM + tag + "/" + filename, {
       method: request.method,
       headers,
       redirect: "manual",
