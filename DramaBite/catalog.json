@@ -1,6 +1,30 @@
 {
-  "version": 2,
+  "version": 3,
   "series": [
+    {
+      "id": "midnight-ceo",
+      "title": "Married to the Midnight CEO",
+      "genre": "CEO Romance",
+      "year": 2026,
+      "gradientIndex": 0,
+      "symbolName": "crown.fill",
+      "baseLikes": 128400,
+      "tagline": "One contract. Ninety days. No falling in love.",
+      "synopsis": "Broke illustrator June signs a 90-day contract marriage with insomniac tech CEO Adrian Vale to save her studio. He has one rule: never ask about the locked floor. On night one, she hears a music box behind its door.",
+      "eps": [
+        "The Contract"
+      ],
+      "episodes": [
+        {
+          "id": "midnight-ceo-e01",
+          "number": 1,
+          "title": "The Contract",
+          "videoURLString": "https://dramabite-media.abdulrahman-apps.workers.dev/ai-v1/midnight-ceo-e01.mp4",
+          "durationSeconds": 77,
+          "isFree": true
+        }
+      ]
+    },
     {
       "id": "sintel",
       "title": "Sintel",
